@@ -1,10 +1,10 @@
 # MediaWiki RefreshSiteStatsTable
 
-Die Pflege der MediaWiki-Erweiterung [RefreshSiteStatsTable](https://www.mediawiki.org/wiki/Extension:RefreshSiteStatsTable/de) wird von WikiMANNia verwaltet.
+Die Pflege der MediaWiki-Erweiterung [RefreshSiteStatsTable](https://wikimannia.org/mediawiki.org/Extension-RefreshSiteStatsTable.html) wird von WikiMANNia verwaltet.
 
-The maintenance of the MediaWiki extension [RefreshSiteStatsTable](https://www.mediawiki.org/wiki/Extension:RefreshSiteStatsTable) is managed by WikiMANNia.
+The maintenance of the MediaWiki extension [RefreshSiteStatsTable](https://wikimannia.org/mediawiki.org/Extension-RefreshSiteStatsTable.html) is managed by WikiMANNia.
 
-El mantenimiento de la extensión de MediaWiki [RefreshSiteStatsTable](https://www.mediawiki.org/wiki/Extension:RefreshSiteStatsTable/es) está gestionado por WikiMANNia.
+El mantenimiento de la extensión de MediaWiki [RefreshSiteStatsTable](https://wikimannia.org/mediawiki.org/Extension-RefreshSiteStatsTable.html) está gestionado por WikiMANNia.
 
 ## Description
 
